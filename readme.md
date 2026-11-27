@@ -88,7 +88,9 @@ The objective of this project is to create a simple and informative online prese
 
 **Sadik Khan**
 
-- GitHub: [@sadikkhan07](https://github.com/sadikkhan07)
+- GitHub: ## 📸 Website Preview
+
+![College Website Homepage](screenshot/preview.png)
 
 ## 📄 License
 
