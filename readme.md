@@ -4,7 +4,7 @@ A responsive college website project designed for **IQ City United World School 
 
 ## 🌐 Live Preview
 
-- **GitHub Repository:** [collage-website](https://github.com/sadikkhan07/collage-website) (screenshot/Screenshot 2026-11-27 233031.png)
+- **GitHub Repository:** ![College Website Homepage](screenshot/preview.png)
 
 ## ✨ Features
 
