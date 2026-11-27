@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+p {
+    text-align: left;
+}
+
+header {
+    box-sizing: border-box;
+}
+
+.nav {
+    width: 100%;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color:blue; */
+    align-items: center;
+    color: whitesmoke;
+    box-sizing: border-box;
+}
+
+.nav1 {
+    padding: 20px;
+    color: white;
+}
+
+.nav2 {
+    padding: 20px;
+}
+
+.nav1 ul {
+    display: flex;
+    gap: 30px;
+}
+
+.nav1 li {
+    list-style: none;
+}
+
+.nav2 ul {
+    display: flex;
+    gap: 20px;
+}
+
+.nav2 li {
+    list-style: none;
+}
+
+.nav2 button {
+    padding: 5px;
+    background-color: white;
+    color: blue;
+    border: none;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.250);
+    /* border:2px solid black; */
+    padding: 10px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav li {
+    list-style: none;
+    margin: 15px;
+}
+
+nav li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 10px;
+    text-transform: capitalize;
+    font-size: 15px;
+    font-family: impact;
+    font-weight: normal;
+
+}
+
+nav input {
+    height: 25px;
+    margin-top: 10px;
+}
+
+nav label {
+    margin-top: 14px;
+    margin-right: 5px;
+}
+
+.box {
+    background: url(bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 600px;
+}
+
+h1 {
+    position: relative;
+    z-index: 10;
+    text-transform: uppercase;
+}
+
+.text {
+    width: 60vw;
+    margin: auto;
+    font-size: 20px;
+    line-height: 1.5;
+    color: black;
+}
+
+.button {
+    width: 60vw;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.button button:first-child {
+    background-color: rgb(53, 53, 182);
+    color: white;
+    padding: 10px;
+    border: none
+}
+
+.button button:nth-child(2) {
+    background-color: rgb(53, 53, 182);
+    color: white;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    border:none;
+   
+
+}
+
+.button button {
+    margin-right: 10px;
+    font-size: 15px;
+    font-weight: bolder;
+}
+
+.image {
+    width: 60vw;
+    margin: auto;
+    margin-top: 20px;
+
+}
+.image img{
+    border:2px solid black;
+}
+footer {
+    background-color: rgb(36, 36, 250);
+    height:180px;
+    width:100vw;
+    display:flex;
+    justify-content: space-around;
+}
+.foot{
+    height:100%;
+    width:250px;
+    padding:20px;
+}
+.content p{
+    color:white;
+    text-transform: capitalize;
+}
+.content{
+    margin-top:2px;
+}
+.social-links{
+    margin-top:5px;
+}
+.social-links img{
+    margin:5px;
+}
+.foot1{
+    padding:20px;
+    color:white;
+}
+.foot1 li{
+   list-style-type: "> ";
+   margin-top:5px;
+}
+.foot1 ul a{
+    text-decoration: none;
+    color:white;
+}
+.foot1 h3{
+    text-decoration: underline;
+    position: relative;
+    left:-15px;
+}
+.foot2{
+    padding:20px;
+    color:white;
+}
+.foot2 li{
+   list-style-type: "> ";
+   margin-top:5px;
+}
+.foot2 ul a{
+    text-decoration: none;
+    color:white;
+}
+.foot2 h3{
+    text-decoration: underline;
+    position: relative;
+    left:-15px;
+}
+.foot3{
+    padding:20px;
+    color:white;
+}
+.foot3 li{
+   list-style:none;
+   margin-top:5px;
+}
+
+.foot2 h3{
+    text-decoration: underline;
+    position: relative;
+    left:-15px;
+}
