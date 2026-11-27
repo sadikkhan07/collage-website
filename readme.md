@@ -4,7 +4,7 @@ A responsive college website project designed for **IQ City United World School 
 
 ## 🌐 Live Preview
 
-- **GitHub Repository:** ![College Website Homepage](screenshot/preview.png)
+![College Website Homepage](screenshot/preview.png)
 
 ## ✨ Features
 
